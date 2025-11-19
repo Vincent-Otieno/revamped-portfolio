@@ -6,20 +6,31 @@ const timeline = [
 		items: [
 			{
 				title: 'Full Stack Developer',
-				place: '@Wimetrix',
-				timePeriod: '2022 - Present',
+				place: 'Freelance',
+				timePeriod: '2025 - Present',
 				description: (
 					<ul>
 						<li>
-							Contributed significantly to the development of main project{' '}
-							<strong>Sooperwizer</strong>, a pivotal project for automating and
-							optimizing textile processes.
+							Designed and built full-stack web applications using the{' '}
+							<strong>MERN stack</strong> (MongoDB, Express.js, React, Node.js) for
+							personal and freelance projects.
 						</li>
 						<li>
-							Designed and developed multiple interactive data visualization
-							dashboards.
+							Developed RESTful APIs and integrated third-party services to create
+							scalable and maintainable solutions.
 						</li>
-						<li>Built several Android applications using React Native.</li>
+						<li>
+							Crafted responsive, user-friendly interfaces with a focus on
+							performance and usability.
+						</li>
+						<li>
+							Applied version control (Git/GitHub) and collaborative development
+							practices to simulate professional workflows.
+						</li>
+						<li>
+							Continuously upskilled in modern web technologies through hands-on
+							projects and self-directed learning.
+						</li>
 					</ul>
 				),
 			},
@@ -30,17 +41,21 @@ const timeline = [
 		items: [
 			{
 				title: 'Full Stack Developer',
-				place: 'House of Professionals (HOP)',
-				timePeriod: '2021 - 2022',
+				place: 'PLP Academy',
+				timePeriod: '2025',
 				description: (
 					<ul>
 						<li>
-							Earned a Full Stack Development certification from the House of
-							Professional Developers.
+							Earned a certification in Full Stack Development with a focus on
+							the <strong>MERN stack</strong>.
 						</li>
 						<li>
-							Awarded for securing the top position in class, demonstrating
-							strong skills and commitment.
+							Acquired comprehensive skills in database design, backend and
+							frontend development, and modern web development practices.
+						</li>
+						<li>
+							Applied practical knowledge through projects encompassing
+							full-stack applications.
 						</li>
 					</ul>
 				),
@@ -51,10 +66,14 @@ const timeline = [
 		title: 'Education',
 		items: [
 			{
-				title: 'Bachelor of Science in Computer Science (BSCS)',
-				place: 'Virtual University of Pakistan',
-				timePeriod: '2022 - Present',
-				description: '',
+				title: 'Software Development',
+				place: 'Self-taught & Online Courses',
+				timePeriod: '2025 – Present',
+				description: (
+					<ul>
+						<li>CS50: Introduction to Computer Science, Harvard University</li>
+					</ul>
+				),
 			},
 		],
 	},
@@ -75,17 +94,15 @@ export const AboutMe = () => {
 			<div>
 				<div className='intro'>
 					<p style={{ marginTop: '20px' }}>
-						👋 Hey, I'm Abdullah Iqbal, a Full Stack Developer.
+						👋 Hey, I'm Vincent Otieno, a Full Stack Developer.
 					</p>
 					<p>
-						I've been working with <strong>React</strong> and{' '}
-						<strong>Node</strong> for the past <strong>three years</strong>,
+						I specialize in the <strong>MERN stack</strong> (MongoDB, Express.js, React, Node.js),
 						building web applications that are fast, scalable and user-friendly.
 					</p>
 					<p>
-						I like solving problems, learning new things, and experimenting with
-						different technologies. When I'm not coding, I'm probably working on
-						a side project or exploring something new.
+						With a strong foundation in modern web technologies, I create full-stack solutions
+						that deliver seamless user experiences and robust backend functionality.
 					</p>
 				</div>
 				<div>

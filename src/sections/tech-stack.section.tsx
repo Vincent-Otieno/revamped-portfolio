@@ -16,11 +16,16 @@ import { SectionTitle } from '../components/section-title.component';
 
 const techs = [
 	{
-		heading: 'Core Stack I Work With',
+		heading: 'MERN Stack (Core Technologies)',
 		items: [
 			{
-				title: 'Next JS',
-				icon: <TbBrandNextjs color='rgb(255, 255, 255)' />,
+				title: 'MongoDB',
+				icon: <DiMongodb color='rgb(0, 237, 100)' />,
+				color: 'rgb(0, 237, 100, 0.7)',
+			},
+			{
+				title: 'Express JS',
+				icon: <SiExpress color='rgba(255, 255, 255)' />,
 				color: 'rgba(255, 255, 255, 0.4)',
 			},
 			{
@@ -33,19 +38,24 @@ const techs = [
 				icon: <FaNodeJs color='rgb(104, 160, 99)' />,
 				color: 'rgb(104, 160, 99)',
 			},
+		],
+	},
+	{
+		heading: 'Additional Technologies',
+		items: [
 			{
 				title: 'TypeScript',
 				icon: <BiLogoTypescript color='rgb(0, 122, 204)' />,
 				color: 'rgba(0, 122, 204, 0.6)',
 			},
 			{
-				title: 'Fastify',
-				icon: <SiFastify color='rgba(255, 255, 255)' />,
+				title: 'Next JS',
+				icon: <TbBrandNextjs color='rgb(255, 255, 255)' />,
 				color: 'rgba(255, 255, 255, 0.4)',
 			},
 			{
-				title: 'Express JS',
-				icon: <SiExpress color='rgba(255, 255, 255)' />,
+				title: 'Fastify',
+				icon: <SiFastify color='rgba(255, 255, 255)' />,
 				color: 'rgba(255, 255, 255, 0.4)',
 			},
 		],
@@ -77,22 +87,17 @@ const techs = [
 		],
 	},
 	{
-		heading: 'Databases I Use',
+		heading: 'Other Databases',
 		items: [
-			{
-				title: 'MsSQL',
-				icon: <DiMsqlServer color='rgb(230, 50, 42)' />,
-				color: 'rgb(241, 83, 75, 0.5)',
-			},
-			{
-				title: 'MongoDB',
-				icon: <DiMongodb color='rgb(0, 237, 100)' />,
-				color: 'rgb(0, 237, 100, 0.7)',
-			},
 			{
 				title: 'MySQL',
 				icon: <SiMysql color='rgb(0, 122, 158)' />,
 				color: 'rgb(0, 122, 158, 0.75)',
+			},
+			{
+				title: 'MsSQL',
+				icon: <DiMsqlServer color='rgb(230, 50, 42)' />,
+				color: 'rgb(241, 83, 75, 0.5)',
 			},
 		],
 	},

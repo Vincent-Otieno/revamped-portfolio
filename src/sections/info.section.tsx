@@ -9,7 +9,7 @@ export const InfoSection = () => {
 	return (
 		<div className='hero-section'>
 			<a
-				href='https://github.com/Abdullahiqbal2021/portfolio-latest'
+				href='https://github.com/Vincent-Otieno'
 				target='_blank'
 				rel='noopener noreferrer'
 				className='github-ribbon'
@@ -23,10 +23,16 @@ export const InfoSection = () => {
 				href='/#about-me'
 			/>
 			<p>Hi, I am</p>
-			<TextHover
-				text='ABDULLAH'
-				className='name'
-			/>
+			<div className='name-container'>
+				<TextHover
+					text='VINCENT'
+					className='name'
+				/>
+				<TextHover
+					text='OTIENO'
+					className='name'
+				/>
+			</div>
 			<p>Full Stack Developer</p>
 			<FloatingButton
 				label='Tech'
@@ -37,19 +43,19 @@ export const InfoSection = () => {
 			<div className='blur'></div>
 			<div className='bottom-bar'>
 				<GlowLink
-					href='https://github.com/Abdullahiqbal2021'
+					href='https://github.com/Vincent-Otieno'
 					color='rgba(255, 255, 255, 0.4)'
 					icon={<FaGithub color='rgba(255, 255, 255,0.9)' />}
 					aria-label='github'
 				/>
 				<GlowLink
-					href='https://www.linkedin.com/in/muhammad-abdullah-iqbal/'
+					href='https://www.linkedin.com/in/vincent-otieno-619b57257/'
 					color='rgb(0, 160, 220, 0.6)'
 					icon={<FaLinkedinIn color='rgb(0, 160, 220)' />}
 					aria-label='linkedin'
 				/>
 				<GlowLink
-					href='mailto:muhammadabdullahiqbal2021@gmail.com'
+					href='mailto:otienovincent299@gmail.com'
 					icon={<IoMailOutline color='rgb(18, 122, 209)' />}
 					color=' rgb(18, 122, 209,0.7)'
 					aria-label='mail'
